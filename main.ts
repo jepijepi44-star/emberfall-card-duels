@@ -1,3 +1,6 @@
+// Emberfall Duels — a lantern-lit card duel against keeper Mara Vane, built for this bounty.
+// The duel itself lives in game/ as plain static files; this entrypoint hands it in.
+console.log("Emberfall Duels: shuffling the night-market decks…");
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
